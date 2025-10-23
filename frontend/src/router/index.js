@@ -4,6 +4,10 @@ import HomeView from "../views/HomeView.vue";
 import AuthView from "../views/AuthView.vue";
 import RegisterView from "@/views/RegisterView.vue";
 import LoginView from "@/views/LoginView.vue";
+import DashboardView from "@/views/DashboardView.vue";
+import TeacherView from "@/views/TeacherView.vue";
+import StudentView from "@/views/StudentView.vue";
+import CourseView from "@/views/CourseView.vue";
 
 Vue.use(VueRouter);
 
@@ -33,6 +37,24 @@ const routes = [
     name: "login",
     component: AuthView,
     children: [{ path: "", component: LoginView }],
+  },
+  {
+    path: "/dashboard/teacher",
+    name: "Teacher",
+    component: DashboardView,
+    children: [{ path: "", component: TeacherView }],
+  },
+  {
+    path: "/dashboard/student",
+    name: "Student",
+    component: DashboardView,
+    children: [{ path: "", component: StudentView }],
+  },
+  {
+    path: "/dashboard/course",
+    name: "Course",
+    component: DashboardView,
+    children: [{ path: "", component: CourseView }],
   },
 ];
 
