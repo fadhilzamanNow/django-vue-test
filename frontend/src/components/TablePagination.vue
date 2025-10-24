@@ -17,26 +17,32 @@
           </tr>
         </thead>
         <tbody>
-          <tr v-for="(item, index) in courseData" :key="index">
+          <tr
+            v-for="(item, index) in courseData"
+            :key="index"
+            class="text-black"
+          >
             <td class="px-6 py-4">{{ index + 1 }}</td>
             <td class="px-6 py-4">{{ item.name }}</td>
             <td class="px-6 py-4">{{ item.startTime }}</td>
             <td class="px-6 py-4">{{ item.endTime }}</td>
             <td class="flex gap-3 items-center">
               <button
-                class="bg-green-400 py-1.5 px-3 text-white rounded-md flex justify-center items-center gap-4"
+                class="bg-green-400 py-1.5 px-3 text-white rounded-md flex justify-center items-center gap-2"
               >
-                Detail <Icon icon="lucide:eye" />
+                <span class="pt-0.5">Detail</span>
+                <Icon icon="lucide:eye" />
               </button>
               <button
-                class="bg-yellow-400 py-1.5 px-3 text-white rounded-md flex justify-center items-center gap-4"
+                class="bg-yellow-400 py-1.5 px-3 text-white rounded-md flex justify-center items-center gap-2"
               >
-                Edit <Icon icon="lucide:square-pen" />
+                <span class="pt-0.5">Edit</span>
+                <Icon icon="lucide:square-pen" />
               </button>
               <button
-                class="bg-red-500 py-1.5 px-3 text-white rounded-md flex justify-center items-center gap-4"
+                class="bg-red-500 py-1.5 px-3 text-white rounded-md flex justify-center items-center gap-2"
               >
-                Delete <Icon icon="lucide:trash-2" />
+                <span class="pt-0.5">Hapus</span> <Icon icon="lucide:trash-2" />
               </button>
             </td>
           </tr>
@@ -53,7 +59,7 @@
           <a
             href="#"
             :class="[
-              'flex items-center justify-center px-4 h-10 leading-tight text-gray-500 bg-white border-blue-400 hover:bg-gray-100 hover:text-gray-700 rounded-md',
+              'flex items-center justify-center px-4 h-10 leading-tight text-gray-500 bg-white border-gray-300 hover:bg-gray-100 hover:text-gray-700 rounded-md',
               pageInfo.currentPage === n && 'border',
             ]"
             >{{ n }}</a

@@ -10,14 +10,14 @@
             <input
               type="text"
               placeholder="Cari Pelajaran"
-              class="py-1 px-2 border border-gray-300 rounded-md outline-none focus:border-blue-600 h-10"
+              class="pt-0.5 px-4 border border-gray-300 rounded-md outline-none focus:border-blue-600 h-10"
             />
           </form>
           <button
             type="submit"
             class="text-white bg-blue-600 px-4 py-2 rounded-md flex justify-center items-center gap-2 h-10"
           >
-            <span class="leading-none border">Tambah Pelajaran</span>
+            <span class="pt-1">Tambah Pelajaran</span>
             <Icon icon="lucide:circle-plus" class="text-lg" />
           </button>
         </div>
