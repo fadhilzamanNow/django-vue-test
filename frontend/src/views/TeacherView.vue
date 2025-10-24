@@ -1,6 +1,6 @@
 <template>
   <div class="w-full">
-    <NavBar />
+    <NavBar title="Teacher Management" />
   </div>
 </template>
 

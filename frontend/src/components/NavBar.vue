@@ -3,7 +3,16 @@
     <div
       class="border-b border-b-slate-200 h-[60px] px-4 flex items-center justify-between"
     >
-      <div class="text-2xl font-bold">Teacher Management</div>
+      <div class="flex items-center gap-2">
+        <div class="p-2">
+          <Icon icon="lucide:list" class="text-2xl block md:hidden" />
+        </div>
+        <div
+          class="text-2xl font-semibold flex justify-center items-center leading-10"
+        >
+          {{ title }}
+        </div>
+      </div>
       <div class="relative">
         <div
           @click="isDropdownOpen = !isDropdownOpen"
@@ -31,6 +40,9 @@
 import { Icon } from "@iconify/vue2";
 export default {
   name: "NavBar",
+  props: {
+    title: String,
+  },
   components: {
     Icon,
   },
